@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "launchcut"
+version = "1.0.0"
+description = "Zero-API code-only launch video & procedural WAV SFX generator for GitHub repos and SaaS demos (4:5, 9:16, 16:9, MCP stdio server)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Shihab Miah" }]
+keywords = ["video", "motion-graphics", "ffmpeg", "sfx", "ai-agents", "mcp", "claude-code", "skill-md", "demo-video"]
+dependencies = [
+    "pillow>=10.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.urls]
+Homepage = "https://github.com/Shihab-Miah/launchcut"
+Repository = "https://github.com/Shihab-Miah/launchcut"
+
+[project.scripts]
+launchcut = "launchcut.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["launchcut*"]
