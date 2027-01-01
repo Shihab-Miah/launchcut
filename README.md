@@ -7,8 +7,24 @@
   <img src="https://img.shields.io/badge/APIs-0%20required-2AA87E?style=flat-square" alt="Zero Paid APIs">
   <img src="https://img.shields.io/badge/aspects-4%3A5%20%7C%209%3A16%20%7C%2016%3A9-14171C?style=flat-square" alt="Multi-Aspect">
   <img src="https://img.shields.io/badge/audio-48kHz%20%7C%20--16%20LUFS-E8AC30?style=flat-square" alt="48kHz Audio">
+  <a href="https://github.com/Shihab-Miah/launchcut/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/demo_film-20s_MP4-34D399?style=flat-square" alt="Watch 20s Demo Film"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-F5F1E8?style=flat-square" alt="MIT License"></a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/Shihab-Miah/launchcut/releases/tag/v1.0.0"><strong>Watch the 20s 1080×1350 Demo Film (Release v1.0.0) →</strong></a>
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/showcase/demo_01_multidevice.png" alt="Multi-device 4:5, 9:16, 16:9 LaunchCut outputs"></td>
+    <td width="50%"><img src="assets/showcase/demo_02_audio_sfx.png" alt="Procedural 48 kHz waveform and 7 WAV SFX generators"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/showcase/demo_03_themes.png" alt="2 Free and 5 Studio Pro editorial themes"></td>
+    <td width="50%"><img src="assets/showcase/demo_04_cli_mcp.png" alt="CLI workflow, MCP stdio config, and green CI"></td>
+  </tr>
+</table>
 
 Turn any GitHub repo, `README.md`, or product JSON spec into a **multi-aspect launch video (`4:5`, `9:16`, `16:9`)** with **frame-locked procedural `48 kHz` stereo SFX & music** — completely in Python + FFmpeg.
 
